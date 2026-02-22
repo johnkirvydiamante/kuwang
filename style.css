@@ -1,0 +1,51 @@
+.page {
+    display: none;
+}
+
+.page.active {
+    display: block;
+}
+
+/* Auth Logic */
+body.not-authenticated .role-logged-in {
+    display: none;
+}
+
+body.authenticated .role-logged-out {
+    display: none;
+}
+
+/* Admin Visibility Logic */
+.role-admin {
+    display: none;
+}
+
+body.is-admin .role-admin {
+    display: block;
+}
+
+/* Custom UI Tweaks */
+#home-page h1 {
+    font-size: 2.5rem;
+}
+
+.dropdown-item.text-danger {
+    color: #dc3545 !important;
+}
+
+.border-top {
+    border-top: 1px solid #dee2e6 !important;
+}
+.btn-outline-primary {
+    border-color: #0d6efd;
+    color: #0d6efd;
+}
+
+.btn-outline-danger {
+    border-color: #dc3545;
+    color: #dc3545;
+}
+
+.table th {
+    font-weight: 600;
+}
